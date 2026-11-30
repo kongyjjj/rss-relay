@@ -27,9 +27,9 @@
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei5852?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei8950?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei0507?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei2575?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.adz2675?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh2982?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei2575?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh7895?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aed3374?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo3371?af=R"/>
@@ -305,6 +305,46 @@
       <prism:url>https://www.science.org/doi/abs/10.1126/science.aei0507?af=R</prism:url>
       <prism:copyright/>
    </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.adz2675?af=R">
+      <title>A fast radio burst at redshift 2, three billion years after the Big Bang</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.adz2675?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6827"&gt;Volume 394, Issue 6827&lt;/a&gt;, Page 990-995, November 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6827, Page 990-995, November 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.adz2675</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-10-08T06:13:14Z</dc:date>
+      <dc:type>Research Article</dc:type>
+      <dc:creator>Manisha Caleb, Themiya Nanayakkara, Benjamin W. Stappers, Inés Pastor-Marazuela, Ilya S. Khrykin, Karl Glazebrook, Nicolas Tejos, J. Xavier Prochaska, Kaustubh Rajwade, Lluis Mas-Ribas, Laura N. Driessen, Wen-fai Fong, Alexa C. Gordon, Jordan L. Hoffmann, Clancy W. James, Fabian Jankowski, Lordrick Kahinga, Michael Kramer, Sunil Simha, Ewan D. Barr, Mechiel Christiaan Bezuidenhout, Xihan Deng, Zeren Lin, Lachlan Marnoch, Christopher D. Martin, Anya Nugent, Kavya Shaji, Jun Tian</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6827</prism:number>
+      <prism:startingPage>990</prism:startingPage>
+      <prism:endingPage>995</prism:endingPage>
+      <prism:coverDate>2026-11-26T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-11-26T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.adz2675</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.adz2675?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh2982?af=R">
+      <title>Atomic functional site scaffolding in biopolymers with RFdiffusion3</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeh2982?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6827"&gt;Volume 394, Issue 6827&lt;/a&gt;, November 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6827, November 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeh2982</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-11-26T08:00:00Z</dc:date>
+      <dc:type>Research Article</dc:type>
+      <dc:creator>Jasper Butcher, Rohith Krishna, Raktim Mitra, Seth M. Woodbury, Donghyo Kim, Rafael I. Brent, Yanjing Li, Nathaniel Corley, Andrew Favor, Anqi Chen, Paul T. Kim, Jonathan Funk, Gabriela Bastidas Reinoso, Kejia Wu, Aiko Muraishi, Helen E. Eisenach, Saman Salike, Simon Mathis, Tuscan Rock Thompson, Antonia Ruder, Enisha Sehgal, Andrew Kubaney, Jie Chen, Yuliya Politanska, Brian Coventry, Odin Zhang, Florence J. Hardy, Bo Qiang, Kieran Didi, Maxwell Kazman, Lars L. Schaaf, Frank DiMaio, David Baker</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6827</prism:number>
+      <prism:coverDate>2026-11-26T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-11-26T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeh2982</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh2982?af=R</prism:url>
+      <prism:copyright/>
+   </item>
    <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aei2575?af=R">
       <title>Abrupt surface water decline during 2023–2024 record warming</title>
       <link>https://www.science.org/doi/abs/10.1126/science.aei2575?af=R</link>
@@ -346,46 +386,6 @@ Günter Blöschl</dc:creator>
       <prism:coverDisplayDate>2026-11-26T08:00:00Z</prism:coverDisplayDate>
       <prism:doi>10.1126/science.aei2575</prism:doi>
       <prism:url>https://www.science.org/doi/abs/10.1126/science.aei2575?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.adz2675?af=R">
-      <title>A fast radio burst at redshift 2, three billion years after the Big Bang</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.adz2675?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6827"&gt;Volume 394, Issue 6827&lt;/a&gt;, Page 990-995, November 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6827, Page 990-995, November 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.adz2675</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-10-08T06:13:14Z</dc:date>
-      <dc:type>Research Article</dc:type>
-      <dc:creator>Manisha Caleb, Themiya Nanayakkara, Benjamin W. Stappers, Inés Pastor-Marazuela, Ilya S. Khrykin, Karl Glazebrook, Nicolas Tejos, J. Xavier Prochaska, Kaustubh Rajwade, Lluis Mas-Ribas, Laura N. Driessen, Wen-fai Fong, Alexa C. Gordon, Jordan L. Hoffmann, Clancy W. James, Fabian Jankowski, Lordrick Kahinga, Michael Kramer, Sunil Simha, Ewan D. Barr, Mechiel Christiaan Bezuidenhout, Xihan Deng, Zeren Lin, Lachlan Marnoch, Christopher D. Martin, Anya Nugent, Kavya Shaji, Jun Tian</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6827</prism:number>
-      <prism:startingPage>990</prism:startingPage>
-      <prism:endingPage>995</prism:endingPage>
-      <prism:coverDate>2026-11-26T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-11-26T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.adz2675</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.adz2675?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh2982?af=R">
-      <title>Atomic functional site scaffolding in biopolymers with RFdiffusion3</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeh2982?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6827"&gt;Volume 394, Issue 6827&lt;/a&gt;, November 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6827, November 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeh2982</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-11-26T08:00:00Z</dc:date>
-      <dc:type>Research Article</dc:type>
-      <dc:creator>Jasper Butcher, Rohith Krishna, Raktim Mitra, Seth M. Woodbury, Donghyo Kim, Rafael I. Brent, Yanjing Li, Nathaniel Corley, Andrew Favor, Anqi Chen, Paul T. Kim, Jonathan Funk, Gabriela Bastidas Reinoso, Kejia Wu, Aiko Muraishi, Helen E. Eisenach, Saman Salike, Simon Mathis, Tuscan Rock Thompson, Antonia Ruder, Enisha Sehgal, Andrew Kubaney, Jie Chen, Yuliya Politanska, Brian Coventry, Odin Zhang, Florence J. Hardy, Bo Qiang, Kieran Didi, Maxwell Kazman, Lars L. Schaaf, Frank DiMaio, David Baker</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6827</prism:number>
-      <prism:coverDate>2026-11-26T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-11-26T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeh2982</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh2982?af=R</prism:url>
       <prism:copyright/>
    </item>
    <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh7895?af=R">
