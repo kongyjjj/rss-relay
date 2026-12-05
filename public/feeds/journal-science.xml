@@ -22,7 +22,6 @@
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aee5904?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aee8374?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aef6372?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh7574?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei0263?af=R"/>
@@ -31,6 +30,7 @@
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei8355?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aed3341?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aec3435?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.adp0865?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6345?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6343?af=R"/>
@@ -201,25 +201,6 @@
       <prism:url>https://www.science.org/doi/abs/10.1126/science.aef6372?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R">
-      <title>A corticostriatal circuit updates subjective beliefs about latent task states</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeh1762</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T08:00:00Z</dc:date>
-      <dc:type>Research Article</dc:type>
-      <dc:creator>Margaret L. DeMaegd, David Hocker, Harsha Gurnani, Mitzi Adler-Wachter, Jonathan Schindler, Shannon S. Schiereck, Cristina Savin, Christine M. Constantinople</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeh1762</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R</prism:url>
-      <prism:copyright/>
-   </item>
    <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R">
       <title>Deliberate translocation of two wallaby species to Wallacea 42,000 years ago</title>
       <link>https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R</link>
@@ -386,6 +367,25 @@
       <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
       <prism:doi>10.1126/science.aec3435</prism:doi>
       <prism:url>https://www.science.org/doi/abs/10.1126/science.aec3435?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R">
+      <title>A corticostriatal circuit updates subjective beliefs about latent task states</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeh1762</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-03T08:00:00Z</dc:date>
+      <dc:type>Research Article</dc:type>
+      <dc:creator>Margaret L. DeMaegd, David Hocker, Harsha Gurnani, Mitzi Adler-Wachter, Jonathan Schindler, Shannon S. Schiereck, Cristina Savin, Christine M. Constantinople</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6828</prism:number>
+      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeh1762</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R</prism:url>
       <prism:copyright/>
    </item>
    <item rdf:about="https://www.science.org/doi/abs/10.1126/science.adp0865?af=R">
