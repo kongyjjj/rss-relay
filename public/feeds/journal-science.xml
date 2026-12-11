@@ -15,45 +15,48 @@
       <prism:publicationName>Science</prism:publicationName>
       <items>
          <rdf:Seq>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aem2610?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.adz8341?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aec6049?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aee5904?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aee8374?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aef6372?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh7574?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei0263?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei2385?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aek2102?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei8355?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aed3341?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aec3435?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.adp0865?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6345?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6343?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aem9861?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen0404?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen3035?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aej3494?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aem7193?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen0271?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen5612?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo2658?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6775?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6776?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6777?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6778?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6779?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6780?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6781?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen4327?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen8880?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6344?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh7972?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo6342?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.ael6226?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aej0110?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.adz5646?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aed1271?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aed2894?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aed6509?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aee1827?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aee9865?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aef3421?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei0873?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aei8587?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aej0828?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aej9101?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aea1196?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen2301?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen2719?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen3292?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen3852?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aem8406?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aek8712?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aem6771?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen6220?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen8879?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aej1866?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R"/>
          </rdf:Seq>
       </items>
    </channel>
@@ -62,807 +65,866 @@
       <url>https://www.science.org/cms/asset/66915cc2-d78c-440c-bfde-711a97f5a502/default_cover.png</url>
       <link>https://www.science.org/loi/science?af=R</link>
    </image>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aem2610?af=R">
-      <title>Science must resist casting the public as passive</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aem2610?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1067-1068, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1067-1068, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aem2610</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.ael6226?af=R">
+      <title>Simulation theory goes to space</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.ael6226?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1194-1194, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1194-1194, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.ael6226</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Books et al.</dc:type>
-      <dc:creator>Elsa Poupardin and Nicolas Brard</dc:creator>
+      <dc:creator>Matthew Kleban</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1067</prism:startingPage>
-      <prism:endingPage>1068</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aem2610</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aem2610?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1194</prism:startingPage>
+      <prism:endingPage>1194</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.ael6226</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.ael6226?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.adz8341?af=R">
-      <title>A trove of antiviral TRIM family E3 ligases in reptiles</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.adz8341?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1090-1095, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1090-1095, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.adz8341</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aej0110?af=R">
+      <title>Animating Earth</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aej0110?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1193-1193, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1193-1193, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aej0110</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>Books et al.</dc:type>
+      <dc:creator>Nathaniel Comfort</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1193</prism:startingPage>
+      <prism:endingPage>1193</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aej0110</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aej0110?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.adz5646?af=R">
+      <title>A martian meteorite that formed ≳4.1 billion years ago samples Mars’ early crust and mantle</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.adz5646?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1232-1237, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1232-1237, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.adz5646</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-10-29T06:00:00Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Ian N. Boys, Meghan R. Quinlan, Nels C. Elde</dc:creator>
+      <dc:creator>Yang Liu, Lee M. Saper, Elizabeth Ann Bell, Chi Ma, Haoyu Li, Jinping Hu, Yunbin Guan, Hayward Melton, Alicia M. Cruz-Uribe, Teng Ee Yap, François L. H. Tissot, Claire E. Bucholz, Karen Ziegler, Carl B. Agee</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1090</prism:startingPage>
-      <prism:endingPage>1095</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.adz8341</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.adz8341?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1232</prism:startingPage>
+      <prism:endingPage>1237</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.adz5646</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.adz5646?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R">
-      <title>Genomic insights into population dynamics at the agropastoral crossroads of East Eurasia</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeb5120</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aed1271?af=R">
+      <title>A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aed1271?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aed1271</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T08:00:00Z</dc:date>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Xiaolu Mao, Xiaomin Yang, Hongwei Hou, Yun Liang, Ruilin Mao, Liang Chen, Yan Xie, Hong Wu, Jianlong Pei, Yu Xu, Rui Wang, Kongyang Zhu, Haifeng He, Hao Ma, Le Tao, Yuchun Wang, Tianyou Bai, Yang Yang, Jiajing Zheng, Qu Shen, Shaoqing Wen, Li Jin, Guoke Chen, Chuan-Chao Wang</dc:creator>
+      <dc:creator>Xupeng Yang, Chen Yang, Yingcheng Wu, Wenying Xu, Haoyu Zhang, Bozhi Luo, Xifu Cheng, Jiaqiang Ma, Yanan Xu, Yuanzhou Zhang, Jingying Hu, Ningzhe Li, Dan Zhao, Zheng Gao, Jian Zhou, Rutao Cui, Daming Gao, Wenxin Qin, Wei Hua, Jia Fan, Cun Wang, Qiang Gao</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeb5120</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeb5120?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aed1271</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aed1271?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aec6049?af=R">
-      <title>A universal platform for semiconducting hydrogels and circuits</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aec6049?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1134-1139, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1134-1139, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aec6049</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aed2894?af=R">
+      <title>Cytoplasmic NLP7 nitrate sensor activates Ca2+-CPK-TOR circuitry to remodel shoot growth</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aed2894?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aed2894</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Xiran Pan, Yiheng Chen, Mo Yang, Yuying Wu, Wenxi Sun, Yuting Zheng, Zhibo Ren, Peiyun Li, Xinyue Wang, Chengyu Wang, Simin Liang, Biqin Yang, Bingqi Wang, Yuda Wu, Xun Lei, Zhiyuan Xiong, Yu-Qing Zheng, Xiaochuan Dai, Zhi Zhang, Jian Pei, Ting Lei</dc:creator>
+      <dc:creator>Yongqi Yu, Ziwei Lin, Aping Guo, Zhuoran Lin, Di Liu, Ruiyuan Zhang, Jinwoo Shin, Lin Shi, Yue Wu, Matthew McCormack, Lei Li, Jen Sheen, Kun-hsiang Liu</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1134</prism:startingPage>
-      <prism:endingPage>1139</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aec6049</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aec6049?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aed2894</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aed2894?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aee5904?af=R">
-      <title>Opposing regulation of emotional versus physical pain by oxytocin in the mouse insular cortex</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aee5904?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aee5904</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aed6509?af=R">
+      <title>Early-life conditions shape lifetime reproductive outcomes in a wild mammal</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aed6509?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1243-1247, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1243-1247, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aed6509</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T08:00:00Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>, , , , , , , , , , , </dc:creator>
+      <dc:creator>Lauren Petrullo, David M. Delaney, Stan Boutin, Jeffrey E. Lane, Andrew G. McAdam, Ben Dantzer</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aee5904</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aee5904?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1243</prism:startingPage>
+      <prism:endingPage>1247</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aed6509</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aed6509?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aee8374?af=R">
-      <title>Cephalopod brain expansion is driven by neurogenic organs outside the central nervous system</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aee8374?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aee8374</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aee1827?af=R">
+      <title>Uniformly strained stable phase-pure FAPbI3 perovskite photovoltaics</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aee1827?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aee1827</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T08:00:00Z</dc:date>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Jessica Stock, Alyson M. Hally, Chaichontat Sriworarat, Ryan Palaganas, Julia Lucey, Gul Dolen, Genevieve Stein-O’Brien, Caroline B. Albertin, Loyal A. Goff</dc:creator>
+      <dc:creator>Mostafa Othman, Austin G. Kuba, Madhubanti Mukherjee, Victor Boureau, Deniz Türkay, Chiara Ongaro, Vladislav Slama, Anaël Jaffrès, Virginia Carnevali, Julian A. Steele, Eduardo Solano, Jonathan S. Austin, Pascal Schouwink, Andrea Vezzosi, Nikolaos Lempesis, Hugo James André Quest, Kerem Artuk, Jonas Lasse Diekmann, Hilal Aybike Can, Daniel A. Jacobs, Michele De Bastiani, Adriana Paracchino, Lisa Champault, Huygen J. Jöbsis, Maartje van der Meer, Mounir D. Mensi, Amit Kumar Sachan, Muzhi Li, Stefan Zeiske, Bin Chen, Sandra Jenatsch, Mark Khenkin, Steven Melendez, Marko Remec, Carolin Ulbrich, Wolfgang Tress, Sascha Feldmann, Nicholas Rolston, Fan Fu, Tom J. Savenije, Nicolas Blondiaux, Edward H. Sargent, Ursula Rothlisberger, Quentin Jeangros, Christophe Ballif, Aïcha Hessler-Wyser, Christian M. Wolff</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aee8374</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aee8374?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aee1827</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aee1827?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aef6372?af=R">
-      <title>Electronic DNA functions in electrochemical transistors</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aef6372?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aef6372</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aee9865?af=R">
+      <title>Multidisciplinary approach reveals archaeological Indigenous breads in the Amazon</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aee9865?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1220-1225, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1220-1225, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aee9865</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T08:00:00Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Lin Gao, Rui Wang, Yongjoon Cho, Yao Yao, Dayong Zhang, Yujie Peng, Yifan Wang, Changjian Liu, Yongfa Cheng, Yuyang Wang, Mengge Wu, Hong Wang, Yu Wang, Lu Li, Junsheng Yu, Xinge Yu, Tobin J. Marks, Antonio Facchetti</dc:creator>
+      <dc:creator>Laura Pereira Furquim, Kelly Brandão, Deepak Kumar Jha, Daniel Cangussu, Jennifer Watling, Sadie Weber, Ximena Villagran, André Strauss, Carlos Augusto da Silva, Valérie F. Schwab, Gerd Gleixner, Ricardo Fernandes, Gilton Mendes dos Santos, Eduardo Neves, Patrick Roberts</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aef6372</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aef6372?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1220</prism:startingPage>
+      <prism:endingPage>1225</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aee9865</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aee9865?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R">
-      <title>Deliberate translocation of two wallaby species to Wallacea 42,000 years ago</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1110-1114, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1110-1114, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeh5214</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aef3421?af=R">
+      <title>CO2-driven chemical recycling of dynamic polymers</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aef3421?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1248-1253, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1248-1253, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aef3421</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Hendri A. F. Kaharudin, Shimona Kealy, Kristofer M. Helgen, Ceri Shipton, Marlon N. R. Ririmasse, Sue O’Connor</dc:creator>
+      <dc:creator>Ru Qiao, Hongxi Luo, Zhi-Qiang Wang, Yuanxin Deng, Da-Hui Qu, He Tian, Ben L. Feringa, Qi Zhang</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1110</prism:startingPage>
-      <prism:endingPage>1114</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeh5214</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh5214?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1248</prism:startingPage>
+      <prism:endingPage>1253</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aef3421</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aef3421?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh7574?af=R">
-      <title>Chiral tertiary alcohols and epoxides from asymmetric C–H activation of α-oxy amides</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeh7574?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1126-1133, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1126-1133, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeh7574</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R">
+      <title>Neural correlates of combinatorial reasoning in the dorsolateral prefrontal cortex</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1226-1231, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1226-1231, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeh5125</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Peng Lu, Zihan Li, Yuxin Ouyang, Xinglong Zhang, Jin-Quan Yu</dc:creator>
+      <dc:creator>Tao Hong and William R. Stauffer</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1126</prism:startingPage>
-      <prism:endingPage>1133</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeh7574</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh7574?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1226</prism:startingPage>
+      <prism:endingPage>1231</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeh5125</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh5125?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aei0263?af=R">
-      <title>A structure-selective endonuclease drives uniparental mitochondrial DNA inheritance</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aei0263?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1140-1145, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1140-1145, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aei0263</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aei0873?af=R">
+      <title>Coupling of electron-bifurcation modules powers aromatic ring reduction</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aei0873?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aei0873</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Mayu Shimomura, Hwa Young Yun, Philip C. Zuzarte, Jared T. Simpson, Haley D. M. Wyatt, Thomas R. Hurd</dc:creator>
+      <dc:creator>Lena Appel, Anuj Kumar, Davide Tamborrini, Tomas C. Pascoa, Kanwal Kayastha, Ulrich Ermler, Tim Kettler, Stefan Bohn, Tristan Reif-Trauttmansdorff, Benjamin D. Engel, Jan M. Schuller, Matthias Boll</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1140</prism:startingPage>
-      <prism:endingPage>1145</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aei0263</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aei0263?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aei0873</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aei0873?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aei2385?af=R">
-      <title>Practical synthesis of chetomin-type alkaloids</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aei2385?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1121-1125, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1121-1125, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aei2385</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aei8587?af=R">
+      <title>Androgen deprivation induces prostate epithelial ferroptosis</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aei8587?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aei8587</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Jian Liu, Robin Ekberg, Hugo Talbot, Mattias Belting, Daniel Strand</dc:creator>
+      <dc:creator>Weiping Li, Jing-Bo Zhou, Zejian Wang, Fereshteh Zandkarimi, Sviatlana N. Samovich, Tal Hirschhorn, Teresa A. Milner, Shouhong Xuan, John R. Christin, Caroline J. Laplaca, Andrew S. Greenberg, John P. Chute, Hanina Hibshoosh, Hülya Bayir, Valerian E. Kagan, Brent R. Stockwell, Michael M. Shen</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1121</prism:startingPage>
-      <prism:endingPage>1125</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aei2385</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aei2385?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aei8587</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aei8587?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aek2102?af=R">
-      <title>Surface-code logical operations on a superconducting quantum processor</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aek2102?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1115-1120, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1115-1120, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aek2102</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aej0828?af=R">
+      <title>Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aej0828?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aej0828</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Weiping Lin, Shaojun Guo, Yuwei Ma, Zhengzhong Yi, Kai Zhang, Jiahao Bei, Jianbin Cai, Sirui Cao, Danning Chen, Guoben Chen, Jianguo Chen, Kefu Chen, Xiawei Chen, Zhe Chen, Zhiyuan Chen, Zihua Chen, Wenhao Chu, Hui Deng, Xun Ding, Zhuzhengqi Ding, Yajie Du, Bo Fan, Daojin Fan, Yuanhao Fu, Dongxin Gao, Ming Gong, Jiacheng Gui, Cheng Guo, Lianchen Han, Tan He, Linyin Hong, Yisen Hu, He-Liang Huang, Yong-Heng Huo, Chenyan Jiang, Lei Jiang, Tao Jiang, Wei Jiang, Zuokai Jiang, Dayu Li, Dongdong Li, Jiaqi Li, Jinjin Li, Junyun Li, Shaowei Li, Wei Li, Xu Li, Yuan Li, Yuhuai Li, Futian Liang, Nanxing Liao, Jin Lin, Maliang Liu, Yancheng Liu, Haoxin Lou, Kailiang Nan, Meijuan Nie, Le Niu, Wenyi Peng, Haoran Qian, Hao Rong, Tao Rong, Yanyan Shao, Huiyan Shen, Qiong Shen, Ganlin Song, Hong Su, Feifan Su, Chenyin Sun, De Sun, Liangchao Sun, Tianzuo Sun, Yingxiu Sun, Yimeng Tan, Jun Tan, Shibiao Tang, Yueyang Tang, Wenbing Tu, Jiafei Wang, Biao Wang, Chang Wang, Chen Wang, Chu Wang, Jian Wang, Rui Wang, Shengtao Wang, Xinzhe Wang, Zhi Wang, Zuolin Wei, Gang Wu, Yulin Wu, Hongjun Xia, Shouzhong Xia, Shiyong Xie, Zhilin Xie, Liang Xiong, Jianping Xu, Yan Xu, Yu Xu, Chun Xue, Kai Yan, Xin Yan, Weifeng Yang, Xinpeng Yang, Yang Yang, Yicheng Yang, Yangsen Ye, Zhenping Ye, Jianghan Yin, Chong Ying, Jiale Yu, Qinjing Yu, Chen Zha, Shaoyu Zhan, Cha Zhang, Fang Zhang, Haibin Zhang, He Zhang, Huanmei Zhang, Kaili Zhang, Qipeng Zhang, Shijia Zhang, Wen Zhang, Xin Zhang, Yiming Zhang, Yongzhuo Zhang, Ziying Zhang, Guming Zhao, Xintao Zhao, Youwei Zhao, Zhong Zhao, Luyuan Zheng, Fei Zhou, Liang Zhou, Naibin Zhou, Chengjun Zhu, Qingling Zhu, Yongsheng Zhu, Guihong Zou, Haonan Zou, Qiang Zhang, Chao-Yang Lu, Jianxin Chen, Cheng-Zhi Peng, Fusheng Chen, XiaoBo Zhu, Jian-Wei Pan</dc:creator>
+      <dc:creator>James T. Okoh, Jacqunae L. Mays, Dasol Han, Emily Brumley, Jin Park, Sudha Janaki-Raman, Edward D. Kantz, Isabella Biscocho, Lingjie He, Ping J. Zhu, Jillian L. Waters, Sean W. Dooling, Hongyi Zhou, Nicolas A. DeBeaubien, Lynnette N. Jackson, Vasiliki Karalis, Santosh Kumar Kuncha, Yuwei Liu, Lucas C. Reineke, Advait Subramanian, Paymaan Jafar-Nejad, Peter Walter, Jeannie Chin, Mauro Costa-Mattioli</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1115</prism:startingPage>
-      <prism:endingPage>1120</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aek2102</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aek2102?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aej0828</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aej0828?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aei8355?af=R">
-      <title>A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aei8355?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1146-1151, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1146-1151, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aei8355</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aej9101?af=R">
+      <title>Geometric-phase resonators</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aej9101?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1254-1258, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1254-1258, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aej9101</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Xudong Wang, Byungwook Kang, Chanwoong Park, Diancheng Chen, Zhiwei Fang, Zhe Huang, Shiqi Liu, Sheng Xu, Hanjun Wang, Xu Chen, Mingdeng Wei, Yuxin Tang, Haijun Yu, Yang Sun, Haoshen Zhou, Kisuk Kang, Songyan Bai</dc:creator>
+      <dc:creator>Daria Smirnova, Yuma Kawaguchi, Filipp Komissarenko, Daria Kafeeva, Dmitry Yasnov, Svetlana Kiriushechkina, Anton Vakulenko, Andrea Alù, Jeffery Allen, Monica Allen, Alexander B. Khanikaev</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1146</prism:startingPage>
-      <prism:endingPage>1151</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aei8355</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aei8355?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1254</prism:startingPage>
+      <prism:endingPage>1258</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aej9101</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aej9101?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aed3341?af=R">
-      <title>Snowball refrigeration of Earth’s crust mimics glacial erosion</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aed3341?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1096-1100, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1096-1100, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aed3341</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R">
+      <title>Meta–decision-making in hierarchical planning</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1259-1264, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1259-1264, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeg1460</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-10-01T06:07:37Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>R. M. Flowers, F. A. Macdonald, R. S. Anderson</dc:creator>
+      <dc:creator>Tianyuan Teng and Peter Dayan</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1096</prism:startingPage>
-      <prism:endingPage>1100</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aed3341</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aed3341?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1259</prism:startingPage>
+      <prism:endingPage>1264</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeg1460</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeg1460?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aec3435?af=R">
-      <title>Compute-in-physics with a memristor dynamic system for combinatorial optimization</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aec3435?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1101-1109, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1101-1109, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aec3435</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R">
+      <title>Mechanically assisted symmetry reconstruction for extraordinary piezoelectricity</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1214-1219, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1214-1219, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeg6262</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Mingrui Jiang, Keyi Shan, Zhiyuan Du, Bofan Yang, Rui Qiu, Yunwei Tong, Chengping He, Zefan Li, Yu Xiao, Ruibin Mao, Peiyi He, Peng Lin, Can Li</dc:creator>
+      <dc:creator>Jinhui Fan, Xiaoyan Lu, Chonghe Wang, Yunpeng Ma, Zijian Hong, Yuzhao Qi, Yanzhe Dong, Xiaoyue Zhang, Chuchu Yang, Yongchun Zou, Xu Zheng, Jiemei Yang, Xiaolong Li, Qian Li, Xiang Xu, Si-Young Choi, Jiyan Dai, Wenwu Cao, Dragan Damjanovic, Hui Li</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1101</prism:startingPage>
-      <prism:endingPage>1109</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aec3435</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aec3435?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1214</prism:startingPage>
+      <prism:endingPage>1219</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeg6262</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeg6262?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R">
-      <title>A corticostriatal circuit updates subjective beliefs about latent task states</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeh1762</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R">
+      <title>Petroseismic evidence for eruptible magma underneath Toba</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1238-1242, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1238-1242, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeg9760</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T08:00:00Z</dc:date>
+      <dc:date>2026-12-03T06:58:07Z</dc:date>
       <dc:type>Research Article</dc:type>
-      <dc:creator>Margaret L. DeMaegd, David Hocker, Harsha Gurnani, Mitzi Adler-Wachter, Jonathan Schindler, Shannon S. Schiereck, Cristina Savin, Christine M. Constantinople</dc:creator>
+      <dc:creator>F. Magrini, L. De Siena, F. Forni, G. Diaferia, N. Riel, B. J. P. Kaus</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeh1762</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh1762?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1238</prism:startingPage>
+      <prism:endingPage>1242</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeg9760</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeg9760?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.adp0865?af=R">
-      <title>Mars’ dynamic habitability, past and present</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.adp0865?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1072-1081, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1072-1081, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.adp0865</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aea1196?af=R">
+      <title>Ancient evolution of human pathogens</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aea1196?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1197-1204, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1197-1204, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aea1196</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Review</dc:type>
-      <dc:creator>B. L. Ehlmann and R. D. Wordsworth</dc:creator>
+      <dc:creator>Charlotte J. Houldcroft and Christina Warinner</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1072</prism:startingPage>
-      <prism:endingPage>1081</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.adp0865</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.adp0865?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1197</prism:startingPage>
+      <prism:endingPage>1204</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aea1196</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aea1196?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6345?af=R">
-      <title>Changing horses</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6345?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1154-1154, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1154-1154, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6345</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
-      <dc:type>Working Life</dc:type>
-      <dc:creator>Mark Hebblewhite</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1154</prism:startingPage>
-      <prism:endingPage>1154</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6345</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6345?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6343?af=R">
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R">
       <title>In Other Journals</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6343?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1083-1084, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1083-1084, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6343</dc:identifier>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1206-1207, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1206-1207, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8539</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Highlights</dc:type>
-      <dc:creator>Corinne Simonti, and Jesse Smith, Corinne Simonti, Phil Szuromi, Melissa McCartney, Bianca Lopez, Jack Huang, Jake S. Yeston, and Yevgeniya Nusinovich</dc:creator>
+      <dc:creator>Corinne Simonti, and Jesse Smith, Mattia Maroso, Stella M. Hurtley, Marc S. Lavine, Madeleine Seale, Brad Wible, and Jesse Smith</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1083</prism:startingPage>
-      <prism:endingPage>1084</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6343</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6343?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1206</prism:startingPage>
+      <prism:endingPage>1207</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8539</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8539?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aem9861?af=R">
-      <title>Did CAR T cell therapies for blood cancer teach the wrong lesson?</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aem9861?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1059-1061, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1059-1061, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aem9861</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R">
+      <title>Without a permission slip</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1266-1266, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1266-1266, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8540</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>Working Life</dc:type>
+      <dc:creator>Navid B. Saleh</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1266</prism:startingPage>
+      <prism:endingPage>1266</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8540</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8540?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen2301?af=R">
+      <title>The X-factor for breaking down carbon rings</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aen2301?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1184-1185, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1184-1185, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aen2301</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Perspective</dc:type>
-      <dc:creator>Malcolm K. Brenner</dc:creator>
+      <dc:creator>John W. Peters and Nishya Mohamed-Raseek</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1059</prism:startingPage>
-      <prism:endingPage>1061</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aem9861</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aem9861?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1184</prism:startingPage>
+      <prism:endingPage>1185</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aen2301</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen2301?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen0404?af=R">
-      <title>The curious cargo of Pleistocene mariners</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aen0404?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1061-1062, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1061-1062, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aen0404</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen2719?af=R">
+      <title>GATOR aid to the rescue</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aen2719?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1183-1184, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1183-1184, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aen2719</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Perspective</dc:type>
-      <dc:creator>Adam Brumm</dc:creator>
+      <dc:creator>David M. Feliciano</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1061</prism:startingPage>
-      <prism:endingPage>1062</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aen0404</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen0404?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1183</prism:startingPage>
+      <prism:endingPage>1184</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aen2719</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen2719?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen3035?af=R">
-      <title>How cephalopods build big brains</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aen3035?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1057-1058, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1057-1058, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aen3035</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen3292?af=R">
+      <title>Prostate cancer death by ferroptosis</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aen3292?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1186-1187, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1186-1187, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aen3292</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Perspective</dc:type>
-      <dc:creator>Simon G. Sprecher</dc:creator>
+      <dc:creator>Sophia Manukian and Scott J. Dixon</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1057</prism:startingPage>
-      <prism:endingPage>1058</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aen3035</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen3035?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1186</prism:startingPage>
+      <prism:endingPage>1187</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aen3292</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen3292?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aej3494?af=R">
-      <title>Built with earth</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aej3494?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1062-1063, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1062-1063, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aej3494</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen3852?af=R">
+      <title>How cancer recruits the brain</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aen3852?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1187-1188, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1187-1188, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aen3852</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Perspective</dc:type>
-      <dc:creator>Jean-Emmanuel Aubert and Samuel Auger</dc:creator>
+      <dc:creator>Frank Winkler</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1062</prism:startingPage>
-      <prism:endingPage>1063</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aej3494</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aej3494?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1187</prism:startingPage>
+      <prism:endingPage>1188</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aen3852</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen3852?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aem7193?af=R">
-      <title>Maintain Canada’s environmental safeguards</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aem7193?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1070-1070, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1070-1070, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aem7193</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aem8406?af=R">
+      <title>Add Arctic amphibians to conservation plans</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aem8406?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1196-1196, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1196-1196, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aem8406</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Letter</dc:type>
-      <dc:creator>Miao Li, Marie Auger-Méthé, and Julia K. Baum</dc:creator>
+      <dc:creator>Amaël Borzée and Irina V. Maslova</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1070</prism:startingPage>
-      <prism:endingPage>1070</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aem7193</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aem7193?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1196</prism:startingPage>
+      <prism:endingPage>1196</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aem8406</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aem8406?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen0271?af=R">
-      <title>Mexico’s megadiversity under a megathreat</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aen0271?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1069-1070, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1069-1070, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aen0271</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aek8712?af=R">
+      <title>Closing the HBCU research capacity gap</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aek8712?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1195-1196, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1195-1196, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aek8712</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Letter</dc:type>
-      <dc:creator>Rodrigo Beas-Luna, Jonas A. Aguirre-Liguori, Lorenzo Alvarez-Filip, Julio Campo, Gabriela Castaño-Meneses, Angela P. Cuervo-Robayo, Wesley Dattilo, Juan Manuel Dupuy-Rada, Pilar A. Gomez-Ruiz, J. Luis Hernandez-Stefanoni, Rafael A. Lara-Resendiz, Gabriela Mendoza-Gonzalez, Angela Nava-Bolaños, David A. Prieto-Torres, Pilar Rodriguez, Cuauhtemoc Saenz-Romero, Jose Miguel Sandoval-Gil, Carolina Ureta, Jose Alberto Zepeda-Dominguez, and Enrique Martinez-Meyer</dc:creator>
+      <dc:creator>M. C. Brown</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1069</prism:startingPage>
-      <prism:endingPage>1070</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aen0271</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen0271?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1195</prism:startingPage>
+      <prism:endingPage>1196</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aek8712</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aek8712?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen5612?af=R">
-      <title>Southeast Asia must tackle the roots of haze</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aen5612?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1069-1069, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1069-1069, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aen5612</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aem6771?af=R">
+      <title>Upgrade tiger corridors in India</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aem6771?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1195-1195, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1195-1195, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aem6771</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Letter</dc:type>
-      <dc:creator>Tharaka S. Priyadarshana and Carlos Martínez-Núñez</dc:creator>
+      <dc:creator>Sandeep Sharma and Trishna Dutta</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1069</prism:startingPage>
-      <prism:endingPage>1069</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aen5612</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen5612?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1195</prism:startingPage>
+      <prism:endingPage>1195</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aem6771</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aem6771?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo2658?af=R">
-      <title>Erratum for the Research Article “Ultralow chromium doping enables all-PbSe thermoelectric cooling”</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo2658?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo2658</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R">
+      <title>Erratum for the Research Article “Height does not impair the hydraulic system of the tallest tropical Dipterocarp trees”</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo7235</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T08:00:00Z</dc:date>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
       <dc:type>Errata</dc:type>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo2658</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo2658?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo7235</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo7235?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6775?af=R">
-      <title>Inside the global, crowdsourced effort to make sense of AI’s massive Riemann proof</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6775?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1042-1043, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1042-1043, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6775</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R">
+      <title>Erratum for the Report “Lacking control increases illusory pattern perception”</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo7900</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
+      <dc:type>Errata</dc:type>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo7900</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo7900?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R">
+      <title>Power struggle</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1178-1182, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1178-1182, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8962</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>Feature</dc:type>
+      <dc:creator>Catherine Offord</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1178</prism:startingPage>
+      <prism:endingPage>1182</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8962</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8962?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R">
+      <title>Researchers unlock new rules of blood-brain barrier</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1168-1169, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1168-1169, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8976</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>In Depth</dc:type>
+      <dc:creator>Jennie Erin Smith</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1168</prism:startingPage>
+      <prism:endingPage>1169</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8976</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8976?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R">
+      <title>A workhorse of quantum computing gets a long-overdue makeover</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1170-1171, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1170-1171, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8977</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>In Depth</dc:type>
       <dc:creator>Zack Savitsky</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1042</prism:startingPage>
-      <prism:endingPage>1043</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6775</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6775?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1170</prism:startingPage>
+      <prism:endingPage>1171</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8977</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8977?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6776?af=R">
-      <title>One in five Rohingya refugees infected with hepatitis C</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6776?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1044-1045, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1044-1045, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6776</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R">
+      <title>HHS proposal would ease ethical oversight of some human studies</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1171-1172, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1171-1172, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8978</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>In Depth</dc:type>
-      <dc:creator>Piyas Biswas</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1044</prism:startingPage>
-      <prism:endingPage>1045</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6776</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6776?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6777?af=R">
-      <title>More than 20,000 journals boast dubious ‘impact factors’</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6777?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1046-1047, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1046-1047, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6777</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
-      <dc:type>In Depth</dc:type>
-      <dc:creator>Alicia Gallegos</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1046</prism:startingPage>
-      <prism:endingPage>1047</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6777</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6777?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6778?af=R">
-      <title>Superconducting qubits pass quantum computing milestone</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6778?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1048-1049, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1048-1049, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6778</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
-      <dc:type>In Depth</dc:type>
-      <dc:creator>Adrian Cho</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1048</prism:startingPage>
-      <prism:endingPage>1049</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6778</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6778?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6779?af=R">
-      <title>Gaia poised to reveal a trove of giant planets</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6779?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1049-1050, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1049-1050, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6779</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
-      <dc:type>In Depth</dc:type>
-      <dc:creator>Daniel Clery</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1049</prism:startingPage>
-      <prism:endingPage>1050</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6779</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6779?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6780?af=R">
-      <title>A little ignorance can make AIs more creative</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6780?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1051-1051, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1051-1051, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6780</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
-      <dc:type>In Depth</dc:type>
-      <dc:creator>Celina Zhao</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1051</prism:startingPage>
-      <prism:endingPage>1051</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6780</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6780?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6781?af=R">
-      <title>University uncertainty</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6781?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1052-1056, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1052-1056, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6781</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
-      <dc:type>Feature</dc:type>
       <dc:creator>Sara Reardon</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1052</prism:startingPage>
-      <prism:endingPage>1056</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6781</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6781?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1171</prism:startingPage>
+      <prism:endingPage>1172</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8978</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8978?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen4327?af=R">
-      <title>From continental exploration to global prediction: Why the future of Antarctic science relies on sustained observations and international collaboration</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aen4327?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aen4327</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R">
+      <title>A 1977 pandemic killed 700,000 people, right? No, it didn’t</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1172-1173, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1172-1173, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8979</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T08:00:00Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>In Depth</dc:type>
+      <dc:creator>Kai Kupferschmidt</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1172</prism:startingPage>
+      <prism:endingPage>1173</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8979</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8979?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R">
+      <title>Sulfur may supercharge horses’ athletic prowess</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1173-1174, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1173-1174, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8980</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>In Depth</dc:type>
+      <dc:creator>Erik Stokstad</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1173</prism:startingPage>
+      <prism:endingPage>1174</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8980</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8980?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R">
+      <title>NIH plans mandate to post papers as preprints</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1174-1175, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1174-1175, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8981</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>In Depth</dc:type>
+      <dc:creator>Jeffrey Brainard</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1174</prism:startingPage>
+      <prism:endingPage>1175</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8981</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8981?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R">
+      <title>Human ancestors butchered an elephant 2.6 million years ago</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1176-1177, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1176-1177, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8982</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>In Depth</dc:type>
+      <dc:creator>Ann Gibbons</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1176</prism:startingPage>
+      <prism:endingPage>1177</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8982</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8982?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R">
+      <title>U.S. rollout of ultraprocessed food definition baffles researchers</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1177-1177, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1177-1177, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo9273</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
+      <dc:type>In Depth</dc:type>
+      <dc:creator>Dan Charles</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1177</prism:startingPage>
+      <prism:endingPage>1177</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo9273</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo9273?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen6220?af=R">
+      <title>Answering biology’s biggest questions requires mesoscale exploration</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aen6220?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aen6220</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-10T08:00:00Z</dc:date>
       <dc:type>Expert Voices</dc:type>
-      <dc:creator>Patricia Miloslavich </dc:creator>
+      <dc:creator>Qionghai Dai</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aen4327</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen4327?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aen6220</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen6220?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen8880?af=R">
-      <title>Unmet desire for science in policy</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aen8880?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1041-1041, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1041-1041, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aen8880</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen8879?af=R">
+      <title>The science of social media in court</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aen8879?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1163-1163, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1163-1163, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aen8879</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Editorial</dc:type>
-      <dc:creator>Adam Seth Levine and Henry Farrell</dc:creator>
+      <dc:creator>Jay J. Van Bavel</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1041</prism:startingPage>
-      <prism:endingPage>1041</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aen8880</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen8880?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1163</prism:startingPage>
+      <prism:endingPage>1163</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aen8879</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aen8879?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6344?af=R">
-      <title>New Products</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6344?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1152-1152, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1152-1152, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6344</dc:identifier>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aej1866?af=R">
+      <title>Research to improve the psychological well-being of dogs</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aej1866?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1189-1192, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1189-1192, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aej1866</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
-      <dc:type>New Products</dc:type>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1152</prism:startingPage>
-      <prism:endingPage>1152</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6344</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6344?af=R</prism:url>
-      <prism:copyright/>
-   </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeh7972?af=R">
-      <title>The persistence of memory in health AI</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeh7972?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1064-1066, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1064-1066, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeh7972</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Policy Forum</dc:type>
-      <dc:creator>Kenneth D. Mandl</dc:creator>
+      <dc:creator>Kafui Dzirasa, Margaret Gruen, Jean Mary Zarate, Ishmail Abdus-Saboor, Raag Airan, David Anderson, Sharon Campbell, David E. Carlson, Frances Chen, Tonya Cherukuri, Latasha Crawford, Gail C. Golab, C. Rory Goodwin, Anamarie Johnson, Shaniece Jones, Conor Liston, Hannes Lohi, Erica Kimmerling, Stephanie A. Montgomery, Louis J. Muglia, Natasha Olby, Sudip S. Parikh, Talmo D. Pereira, Matthias Stangl, Christofer Nelson, Hongkui Zeng, Lindsay Marshall, Kathleen Conlee, and Brian Hare</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1064</prism:startingPage>
-      <prism:endingPage>1066</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeh7972</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeh7972?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1189</prism:startingPage>
+      <prism:endingPage>1192</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aej1866</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aej1866?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo6342?af=R">
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R">
       <title>In Science Journals</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aeo6342?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6828"&gt;Volume 394, Issue 6828&lt;/a&gt;, Page 1082-1084, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6828, Page 1082-1084, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aeo6342</dc:identifier>
+      <link>https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6829"&gt;Volume 394, Issue 6829&lt;/a&gt;, Page 1205-1207, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6829, Page 1205-1207, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aeo8538</dc:identifier>
       <dc:source>Science</dc:source>
-      <dc:date>2026-12-03T07:00:04Z</dc:date>
+      <dc:date>2026-12-10T07:00:11Z</dc:date>
       <dc:type>Research Highlights</dc:type>
-      <dc:creator>Michael Funk, and Stella M. Hurtley, Corinne Simonti, Angela Hessler, Marc S. Lavine, Leslie Ferrarelli, Ian S. Osborne, Claire Olingy, Jack Huang, Keith T. Smith, Mattia Maroso, Yury Suleymanov, Sacha Vignieri, Jake S. Yeston, and Mazhar Ali</dc:creator>
+      <dc:creator>Michael Funk, and Keith T. Smith, Phil Szuromi, Sacha Vignieri, Angela Hessler, Jake S. Yeston, Ian S. Osborne, John Foley, Mattia Maroso, Leoma Bere, Corinne Simonti, Michael A. Funk, Priscilla N. Kelly, Stella M. Hurtley, Unnati Sonawala, and Madeleine Seale</dc:creator>
       <prism:publicationName>Science</prism:publicationName>
       <prism:volume>394</prism:volume>
-      <prism:number>6828</prism:number>
-      <prism:startingPage>1082</prism:startingPage>
-      <prism:endingPage>1084</prism:endingPage>
-      <prism:coverDate>2026-12-03T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-03T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aeo6342</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo6342?af=R</prism:url>
+      <prism:number>6829</prism:number>
+      <prism:startingPage>1205</prism:startingPage>
+      <prism:endingPage>1207</prism:endingPage>
+      <prism:coverDate>2026-12-10T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-10T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aeo8538</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aeo8538?af=R</prism:url>
       <prism:copyright/>
    </item>
 </rdf:RDF>
