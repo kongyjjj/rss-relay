@@ -43,7 +43,6 @@
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.ael7441?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo5063?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep0959?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep0960?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep1007?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep1008?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep1009?af=R"/>
@@ -52,6 +51,7 @@
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep1013?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep1011?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep0961?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep0960?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aen8496?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeo8932?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeh8575?af=R"/>
@@ -636,27 +636,6 @@
       <prism:url>https://www.science.org/doi/abs/10.1126/science.aep0959?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aep0960?af=R">
-      <title>2026 Runners-up</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aep0960?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6830"&gt;Volume 394, Issue 6830&lt;/a&gt;, Page 1292-1297, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6830, Page 1292-1297, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aep0960</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-17T07:00:20Z</dc:date>
-      <dc:type>Feature</dc:type>
-      <dc:creator>Jocelyn Kaiser, Jennie Erin Smith, Adrian Cho, Jon Cohen, Paul Voosen, Daniel Clery, and Ann Gibbons</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6830</prism:number>
-      <prism:startingPage>1292</prism:startingPage>
-      <prism:endingPage>1297</prism:endingPage>
-      <prism:coverDate>2026-12-17T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-17T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aep0960</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aep0960?af=R</prism:url>
-      <prism:copyright/>
-   </item>
    <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aep1007?af=R">
       <title>Southern Ocean nears shell-dissolving threshold</title>
       <link>https://www.science.org/doi/abs/10.1126/science.aep1007?af=R</link>
@@ -823,6 +802,27 @@
       <prism:coverDisplayDate>2026-12-17T08:00:00Z</prism:coverDisplayDate>
       <prism:doi>10.1126/science.aep0961</prism:doi>
       <prism:url>https://www.science.org/doi/abs/10.1126/science.aep0961?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aep0960?af=R">
+      <title>2026 Runners-up</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aep0960?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6830"&gt;Volume 394, Issue 6830&lt;/a&gt;, Page 1292-1297, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6830, Page 1292-1297, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aep0960</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-17T07:00:20Z</dc:date>
+      <dc:type>Feature</dc:type>
+      <dc:creator>Jocelyn Kaiser, Jennie Erin Smith, Adrian Cho, Jon Cohen, Paul Voosen, Daniel Clery, and Ann Gibbons</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6830</prism:number>
+      <prism:startingPage>1292</prism:startingPage>
+      <prism:endingPage>1297</prism:endingPage>
+      <prism:coverDate>2026-12-17T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-17T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aep0960</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aep0960?af=R</prism:url>
       <prism:copyright/>
    </item>
    <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aen8496?af=R">
