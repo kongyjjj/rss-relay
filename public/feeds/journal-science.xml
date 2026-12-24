@@ -22,13 +22,13 @@
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aec8672?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aee0783?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aee6948?af=R"/>
-            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aef0738?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aef6278?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeg3072?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aej0732?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aej8867?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aek1747?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aek3450?af=R"/>
+            <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aef0738?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.adz3871?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aeg9511?af=R"/>
             <rdf:li rdf:resource="https://www.science.org/doi/abs/10.1126/science.aep0513?af=R"/>
@@ -204,25 +204,6 @@
       <prism:url>https://www.science.org/doi/abs/10.1126/science.aee6948?af=R</prism:url>
       <prism:copyright/>
    </item>
-   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aef0738?af=R">
-      <title>mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations</title>
-      <link>https://www.science.org/doi/abs/10.1126/science.aef0738?af=R</link>
-      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6830"&gt;Volume 394, Issue 6830&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
-      <description>Science, Volume 394, Issue 6830, December 2026. &lt;br/&gt;</description>
-      <dc:identifier>doi:10.1126/science.aef0738</dc:identifier>
-      <dc:source>Science</dc:source>
-      <dc:date>2026-12-17T08:00:00Z</dc:date>
-      <dc:type>Research Article</dc:type>
-      <dc:creator>Jianheng Fox Liu, Luke S. Nicholson, Xizi Chen, Huiyong Cheng, Elias Harold, Wanjun Li, Xinxin Wang, Shino Murakami, Qiuying Chen, Michael G. Kharas, Yanhui Xu, Samie R. Jaffrey</dc:creator>
-      <prism:publicationName>Science</prism:publicationName>
-      <prism:volume>394</prism:volume>
-      <prism:number>6830</prism:number>
-      <prism:coverDate>2026-12-17T08:00:00Z</prism:coverDate>
-      <prism:coverDisplayDate>2026-12-17T08:00:00Z</prism:coverDisplayDate>
-      <prism:doi>10.1126/science.aef0738</prism:doi>
-      <prism:url>https://www.science.org/doi/abs/10.1126/science.aef0738?af=R</prism:url>
-      <prism:copyright/>
-   </item>
    <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aef6278?af=R">
       <title>Polyamine dysregulation causes resistance to sodium channel–targeting antiseizure medications</title>
       <link>https://www.science.org/doi/abs/10.1126/science.aef6278?af=R</link>
@@ -345,6 +326,25 @@
       <prism:coverDisplayDate>2026-12-17T08:00:00Z</prism:coverDisplayDate>
       <prism:doi>10.1126/science.aek3450</prism:doi>
       <prism:url>https://www.science.org/doi/abs/10.1126/science.aek3450?af=R</prism:url>
+      <prism:copyright/>
+   </item>
+   <item rdf:about="https://www.science.org/doi/abs/10.1126/science.aef0738?af=R">
+      <title>mRNAs undergo 5′ nucleotide additions in response to UTP fluctuations</title>
+      <link>https://www.science.org/doi/abs/10.1126/science.aef0738?af=R</link>
+      <content:encoded>Science, &lt;a href="https://www.science.org/toc/science/394/6830"&gt;Volume 394, Issue 6830&lt;/a&gt;, December 2026. &lt;br/&gt;</content:encoded>
+      <description>Science, Volume 394, Issue 6830, December 2026. &lt;br/&gt;</description>
+      <dc:identifier>doi:10.1126/science.aef0738</dc:identifier>
+      <dc:source>Science</dc:source>
+      <dc:date>2026-12-17T08:00:00Z</dc:date>
+      <dc:type>Research Article</dc:type>
+      <dc:creator>Jianheng Fox Liu, Luke S. Nicholson, Xizi Chen, Huiyong Cheng, Harold Elias, Wanjun Li, Xinxin Wang, Shino Murakami, Qiuying Chen, Michael G. Kharas, Yanhui Xu, Samie R. Jaffrey</dc:creator>
+      <prism:publicationName>Science</prism:publicationName>
+      <prism:volume>394</prism:volume>
+      <prism:number>6830</prism:number>
+      <prism:coverDate>2026-12-17T08:00:00Z</prism:coverDate>
+      <prism:coverDisplayDate>2026-12-17T08:00:00Z</prism:coverDisplayDate>
+      <prism:doi>10.1126/science.aef0738</prism:doi>
+      <prism:url>https://www.science.org/doi/abs/10.1126/science.aef0738?af=R</prism:url>
       <prism:copyright/>
    </item>
    <item rdf:about="https://www.science.org/doi/abs/10.1126/science.adz3871?af=R">
